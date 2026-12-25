@@ -35,6 +35,30 @@ const RichText = ({ parts }) => {
       );
     }
 
+    // Same yellow marker as "highlight", but forced to stay on one line even
+    // where highlight-mark's own mobile override would otherwise allow it to
+    // wrap — for a phrase that must never break (an inline style always wins
+    // here, so it isn't at the mercy of utility source order).
+    if (part.type === "highlightNowrap") {
+      return (
+        <span key={i} className="highlight-mark" style={{ whiteSpace: "nowrap" }}>
+          {part.text}
+        </span>
+      );
+    }
+
+    // Same yellow marker, but for a phrase meant to wrap across lines (a
+    // full sentence) instead of staying on one — see the highlight-mark-wrap
+    // utility. `text` can itself be a nested parts array, e.g. so a word
+    // inside the sentence can still be individually nowrap-protected.
+    if (part.type === "highlightWrap") {
+      return (
+        <span key={i} className="highlight-mark-wrap">
+          {typeof part.text === "string" ? part.text : <RichText parts={part.text} />}
+        </span>
+      );
+    }
+
     // A hand-drawn underline under a phrase that must stay on one line.
     if (part.type === "underline") {
       return (

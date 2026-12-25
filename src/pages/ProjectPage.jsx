@@ -7,6 +7,7 @@ import PhoneFrame from "../components/PhoneFrame";
 import ProblemRow from "../components/ProblemRow";
 import LoopDrawing from "../components/LoopDrawing";
 import SectionDivider from "../components/SectionDivider";
+import RichText from "../components/RichText";
 
 const h2Class = "text-ink m-0 font-handwriting text-[clamp(50px,5vw,70px)] leading-[0.9] font-normal";
 
@@ -84,7 +85,7 @@ const ProjectPage = () => {
                         </a>
                       </span>
                     ))
-                  : item.value}
+                  : <RichText parts={item.value} />}
               </dd>
             </div>
           ))}

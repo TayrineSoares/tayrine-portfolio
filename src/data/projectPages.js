@@ -9,7 +9,13 @@ export const projectPages = [
     tagline:
       "A smart kitchen assistant for restaurants. It helps the team know what to prep, how much to order, and what each dish really costs.",
     meta: [
-      { label: "my role", value: "Full-stack software engineer, building it end to end" },
+      {
+        label: "my role",
+        value: [
+          "Full-stack software engineer, from intern to ",
+          { text: "co-founder", type: "nowrap" },
+        ],
+      },
       { label: "when", value: "December 2025 to now" },
       { label: "stack", value: "React, Node.js, Postgres on Supabase, Tailwind CSS, Vercel" },
       { label: "see it", links: [{ text: "mykitchenops.com", href: "https://www.mykitchenops.com/" }] },

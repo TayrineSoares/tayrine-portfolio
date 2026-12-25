@@ -34,6 +34,16 @@ export const hero = {
     },
     ", building software for restaurant kitchens.",
   ],
+  coFounderNote: [
+    {
+      type: "highlightWrap",
+      text: [
+        "I joined as an intern and became a ",
+        { text: "co-founder", type: "nowrap" },
+        " within a year.",
+      ],
+    },
+  ],
   links: [
     { label: "See what I’ve made", href: "#projects" },
     { label: "How I got here", href: "#story" },

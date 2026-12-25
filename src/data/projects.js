@@ -6,7 +6,7 @@ export const projects = [
     id: "mykitchenops",
     name: "MyKitchenOps",
     short: "Software that runs a restaurant’s back of house.",
-    note: "from intern to co-founder",
+    note: ["from intern to ", { text: "co-founder", type: "nowrap" }],
     img: "/images/mykitchenops-home.jpg",
     tilt: -1.4,
     tape: -2.1,

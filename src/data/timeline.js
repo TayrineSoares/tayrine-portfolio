@@ -68,8 +68,10 @@ export const timeline = [
     doodle: "stepsFlag",
     doodleAlt: "A drawing of someone climbing three steps with a flag on top",
     body: [
-      { text: "I joined MyKitchenOps as an intern. Three months later I was a software engineer. Now I’m also a co-founder. We build software for restaurant kitchens, so my whole path ended up being " },
-      { text: "the job description.", type: "highlight" },
+      { text: "I joined MyKitchenOps as an intern. Three months later I was a software engineer, and " },
+      { text: "within a year, a ", type: "highlight" },
+      { text: "co-founder.", type: "highlightNowrap" },
+      { text: " We build software for restaurant kitchens, so my whole path ended up being the job description." },
     ],
   },
   {

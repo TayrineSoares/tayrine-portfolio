@@ -52,6 +52,7 @@ const Ticket = () => {
                 line.weight === "bold" && !line.indent ? "text-[21px] font-bold" : "",
                 line.indent ? "pl-[26px]" : "",
                 line.emphasis ? "font-bold text-[#b3123a]" : "",
+                line.nowrap ? "whitespace-nowrap" : "",
               ]
                 .filter(Boolean)
                 .join(" ")}

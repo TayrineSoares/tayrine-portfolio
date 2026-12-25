@@ -26,6 +26,10 @@ const Hero = () => (
         <RichText parts={hero.currentRole} />
       </p>
 
+      <p className="mt-3.5 max-w-[32em] text-[19px] text-pretty">
+        <RichText parts={hero.coFounderNote} />
+      </p>
+
       <div className="mt-7 flex flex-wrap gap-x-7 gap-y-2">
         {hero.links.map((link) => (
           <a key={link.href} href={link.href} className="font-bold">

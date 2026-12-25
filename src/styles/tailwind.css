@@ -106,6 +106,18 @@
   }
 }
 
+/* Same highlighter marker, but for a phrase meant to wrap onto several
+   lines (a full sentence, say) rather than stay on one. The background is
+   only ever computed for a single line's worth of box, so a wrapped
+   multi-line span needs box-decoration-break: clone to get its own copy of
+   that background per line, instead of one slice stretched/cut across all
+   of them. */
+@utility highlight-mark-wrap {
+  background: linear-gradient(var(--color-highlighter), var(--color-highlighter)) no-repeat 0 78% / 100% 38%;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
 /* ============================================
    MOTION
 

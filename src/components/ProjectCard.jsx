@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 import TapedShot from "./TapedShot";
+import RichText from "./RichText";
 
 const ProjectCard = ({ project }) => (
   <Link
@@ -24,7 +25,7 @@ const ProjectCard = ({ project }) => (
     <strong className="mt-4 block text-xl">{project.name}</strong>
     <span className="mt-0.5 block">{project.short}</span>
     <span className="text-red-pen font-handwriting mt-2.5 block text-[30px] leading-none">
-      {project.note}
+      <RichText parts={project.note} />
     </span>
   </Link>
 );
