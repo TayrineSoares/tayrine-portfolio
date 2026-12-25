@@ -7,7 +7,7 @@ const Header = () => {
   const closeMenu = () => setOpen(false);
 
   return (
-    <header className="bg-paper border-grid sticky top-0 z-50 border-b">
+    <header className="bg-paper/95 border-grid sticky top-0 z-50 border-b">
       <div className="relative mx-auto flex max-w-[1160px] items-center justify-between gap-6 px-6 py-[26px]">
         <a href="#top" onClick={closeMenu} className="font-handwriting text-[38px] leading-none no-underline">
           Tayrine Soares
@@ -26,7 +26,7 @@ const Header = () => {
 
         <nav
           id="site-nav"
-          className={`${open ? "flex" : "hidden"} bg-paper border-grid absolute inset-x-0 top-full z-20 flex-col gap-2 border-t px-6 py-4 min-[821px]:static min-[821px]:z-auto min-[821px]:flex min-[821px]:flex-row min-[821px]:gap-[30px] min-[821px]:border-0 min-[821px]:bg-transparent min-[821px]:p-0`}
+          className={`${open ? "flex" : "hidden"} bg-paper/95 border-grid absolute inset-x-0 top-full z-20 flex-col items-end gap-2 border-t px-6 py-4 min-[821px]:static min-[821px]:z-auto min-[821px]:flex min-[821px]:flex-row min-[821px]:items-center min-[821px]:gap-[30px] min-[821px]:border-0 min-[821px]:bg-transparent min-[821px]:p-0`}
         >
           {nav.map((item) => (
             <a key={item.href} href={item.href} onClick={closeMenu} className="py-2.5">
