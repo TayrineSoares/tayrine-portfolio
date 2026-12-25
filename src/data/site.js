@@ -9,13 +9,35 @@ export const nav = [
 ];
 
 export const hero = {
-  heading: ["Hi, I’m Tayrine.", "What can we make better?"],
-  intro: [
-    { text: "I’m a full-stack software engineer in Toronto. I listen, ask a lot of questions, and turn what I learn into products that " },
-    { text: "work well and feel good to use.", type: "highlight" },
+  heading: [
+    "I’m Tayrine, a ",
+    { text: "full-stack", type: "nowrap" },
+    " software engineer in Toronto.",
   ],
-  body: "I like the whole process: understanding the problem, planning the solution, and building it end to end. Sometimes that means fixing what’s broken. Sometimes it’s making a good thing even better.",
-  cta: { label: "see how I got here", href: "#story" },
+  intro: [
+    "I ask ",
+    { text: "a lot of questions", type: "underline" },
+    ", understand the problem, and design the solution before I write any code.",
+  ],
+  paragraphs: [
+    "Before tech, I worked in civil engineering and hospitality. That shaped how I work today: structured, calm, and focused on solving real problems. I bring that to everything I build, with usability, scalability and clean architecture in mind.",
+  ],
+  currentRole: [
+    "Right now I’m at ",
+    {
+      text: "MyKitchenOps",
+      type: "link",
+      href: "https://www.mykitchenops.com/",
+      target: "_blank",
+      rel: "noreferrer",
+      className: "font-bold",
+    },
+    ", building software for restaurant kitchens.",
+  ],
+  links: [
+    { label: "See what I’ve made", href: "#projects" },
+    { label: "How I got here", href: "#story" },
+  ],
 };
 
 export const ticket = {

@@ -8,25 +8,31 @@ const Hero = () => (
     className="mx-auto flex max-w-[1160px] flex-wrap items-center gap-x-14 gap-y-12 px-6 pt-[30px] pb-14"
   >
     <div className="min-w-0 flex-[1_1_520px]">
-      <h1 className="text-ink m-0 font-handwriting leading-[0.9] font-normal">
-        <span className="block text-[clamp(60px,8vw,110px)]">{hero.heading[0]}</span>
-        <span className="mt-2 block text-[clamp(40px,5vw,68px)]">{hero.heading[1]}</span>
+      <h1 className="m-0 max-w-[13em] text-[clamp(36px,4.1vw,56px)] leading-[1.1] font-bold tracking-[-0.022em] text-balance">
+        <RichText parts={hero.heading} />
       </h1>
 
-      <p className="mt-[34px] max-w-[33em] text-[21px]">
+      <p className="mt-[26px] max-w-[25em] text-[clamp(21px,1.9vw,25px)] leading-[1.5] text-pretty">
         <RichText parts={hero.intro} />
       </p>
 
-      <p className="mt-4 max-w-[36em]">{hero.body}</p>
+      {hero.paragraphs.map((paragraph) => (
+        <p key={paragraph} className="mt-[22px] max-w-[32em] text-[19px] text-pretty">
+          {paragraph}
+        </p>
+      ))}
 
-      <p className="mt-5">
-        <a
-          href={hero.cta.href}
-          className="text-red-pen font-handwriting inline-block py-2 text-[36px] leading-none"
-        >
-          {hero.cta.label}
-        </a>
+      <p className="mt-3.5 max-w-[32em] text-[19px] text-pretty">
+        <RichText parts={hero.currentRole} />
       </p>
+
+      <div className="mt-7 flex flex-wrap gap-x-7 gap-y-2">
+        {hero.links.map((link) => (
+          <a key={link.href} href={link.href} className="font-bold">
+            {link.label}
+          </a>
+        ))}
+      </div>
     </div>
 
     <Ticket />

@@ -40,7 +40,7 @@ export const timeline = [
     doodle: "steamingPot",
     doodleAlt: "A drawing of a steaming pot",
     body: "I started on the line at Jack Astor’s and won Rookie of the Year. After a few more restaurants, I finished this chapter as a supervisor at Pizzeria Libretto. Kitchens taught me to stay calm, and to notice what people need before they ask.",
-    award: { icon: "star", label: "award number one: best newbie" },
+    award: { icon: "star", label: "award number one, more to come" },
   },
   {
     id: "back-to-school",

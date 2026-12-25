@@ -89,7 +89,6 @@ const Timeline = () => {
           strokeLinejoin="round"
         >
           <path d={path} stroke="#a9b8e6" strokeWidth="2.5" strokeDasharray="2 11" />
-          <path d={path} stroke="#1c39b0" strokeWidth="4" />
         </svg>
 
         {timeline.map((stop, i) => (

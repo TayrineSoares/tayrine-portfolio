@@ -1,6 +1,6 @@
-// Renders a string, or an array of plain/highlight/link segments, as copy
-// that can carry an inline highlighter mark or link without the data file
-// needing to know any markup.
+// Renders a string, or an array of plain/highlight/link/nowrap/underline
+// segments, as copy that can carry inline styling or links without the data
+// file needing to know any markup.
 
 const RichText = ({ parts }) => {
   if (typeof parts === "string") return parts;
@@ -21,9 +21,41 @@ const RichText = ({ parts }) => {
       // Only pass a className when this link needs to diverge from that
       // (e.g. a link that keeps one fixed color and never turns red-pen).
       return (
-        <a key={i} href={part.href} className={part.className}>
+        <a key={i} href={part.href} target={part.target} rel={part.rel} className={part.className}>
           {part.text}
         </a>
+      );
+    }
+
+    if (part.type === "nowrap") {
+      return (
+        <span key={i} className="whitespace-nowrap">
+          {part.text}
+        </span>
+      );
+    }
+
+    // A hand-drawn underline under a phrase that must stay on one line.
+    if (part.type === "underline") {
+      return (
+        <span key={i} className="relative inline-block whitespace-nowrap">
+          {part.text}
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 300 18"
+            preserveAspectRatio="none"
+            className="pointer-events-none absolute bottom-[-0.2em] left-[-1%] h-[0.34em] w-[102%] overflow-visible"
+          >
+            <path
+              d="M3 8C52 3 96 11 148 7S248 2 297 6C240 9 176 10 118 14"
+              fill="none"
+              stroke="#c21f33"
+              strokeWidth="3.4"
+              strokeLinecap="round"
+              vectorEffect="non-scaling-stroke"
+            />
+          </svg>
+        </span>
       );
     }
 
