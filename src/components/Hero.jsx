@@ -1,65 +1,36 @@
-import '../styles/Hero.css';
+import { hero } from "../data/site";
+import RichText from "./RichText";
+import Ticket from "./Ticket";
 
+const Hero = () => (
+  <section
+    id="top"
+    className="mx-auto flex max-w-[1160px] flex-wrap items-center gap-x-14 gap-y-12 px-6 pt-[30px] pb-14"
+  >
+    <div className="min-w-0 flex-[1_1_520px]">
+      <h1 className="text-ink m-0 font-handwriting leading-[0.9] font-normal">
+        <span className="block text-[clamp(60px,8vw,110px)]">{hero.heading[0]}</span>
+        <span className="mt-2 block text-[clamp(40px,5vw,68px)]">{hero.heading[1]}</span>
+      </h1>
 
-const Hero = () => {
-  return (
-    <section id="hero">
+      <p className="mt-[34px] max-w-[33em] text-[21px]">
+        <RichText parts={hero.intro} />
+      </p>
 
-      <div className="container hero-container">
+      <p className="mt-4 max-w-[36em]">{hero.body}</p>
 
-        {/* TOP CONTAINER - TEXT + PROFILE PIC SIDE BY SIDE */}
-        <div className="hero-text">
-          <div className="hero-text-left">
-             <p className="intro">Hi, I'm Tayrine</p>
-            <h1 className="hero-name">Software Engineer</h1>
-            <p className="hero-subheading">
-              I enjoy building applications that <span className="highlight">work well</span> and <span className="highlight">feel good</span> to use. 
-            </p> 
-        
-              <p className="hero-description" >While I work across the full stack, my soft spot is the  <span className="highlight">frontend</span> : where code meets design and details shape how something feels.</p>
+      <p className="mt-5">
+        <a
+          href={hero.cta.href}
+          className="text-red-pen font-handwriting inline-block py-2 text-[36px] leading-none"
+        >
+          {hero.cta.label}
+        </a>
+      </p>
+    </div>
 
-          </div>
-         
-
-            {/* PROFILE PICTURE */}
-            <div className="hero-image">
-              <img src="/Tayrine_Soares_3.jpg" alt="Tayrine Soares" />
-            </div>
-
-            <hr className="hero-divider" />
-
-          </div>
-
-
-          {/* BOTTOM - VENN DIAGRAM + TEXT SIDE BY SIDE  */}
-       
-
-          <div className="hero-venn-row">
-         
-               <img 
-                src="/images/intersection-arrow-Picsart-BackgroundRemover.png" 
-                alt="Intersection"
-                className="hero-venn"
-              />
-           
-            <div className="hero-venn-text">
-              <p className="hero-description">
-                Before tech, I worked in civil engineering and hospitality, which shaped how I work today: <span className="highlight">structured, calm, and focused on solving real problems. </span> 
-              </p>
-
-              <p className="hero-description">
-                Now, I apply that to building software with a focus on <span className="highlight">usability, scalability</span>, and <span className="highlight">clean architecture</span>.  
-              </p>
-            </div>
-
-          </div>
-
-      </div>
-    </section>
-  );
-};
+    <Ticket />
+  </section>
+);
 
 export default Hero;
-
-
-           

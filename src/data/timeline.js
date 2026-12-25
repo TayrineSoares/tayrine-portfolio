@@ -1,0 +1,98 @@
+// Stops on the "I took the long way into software" timeline.
+// `align` controls the left/middle/right zigzag position of each stop.
+// `body` can be a plain string, or an array of parts for inline links/highlights:
+//   { text, type: 'highlight' } or { text, type: 'link', href }
+
+export const timeline = [
+  {
+    id: "civil-engineering",
+    align: "left",
+    when: "2010, Minas Gerais",
+    title: "Civil engineering",
+    doodle: "buildingFrame",
+    doodleAlt: "A drawing of a building frame",
+    body: "I studied at PUC Minas and learned to design concrete structures: calculations, blueprints, and a healthy respect for things that have to hold. It’s also where my computer science classes lit a little spark for technology.",
+    award: { icon: "spark", label: "the first spark" },
+  },
+  {
+    id: "intern-who-stayed",
+    align: "right",
+    when: "2016, Nova Lima",
+    title: "The intern who stayed",
+    doodle: "hardHat",
+    doodleAlt: "A drawing of a hard hat",
+    body: "I joined Grupo Projeta as an intern and left as a civil engineer. Remember this one, it comes back.",
+  },
+  {
+    id: "brazil-to-canada",
+    align: "mid",
+    when: "2018",
+    title: "Brazil to Canada",
+    doodle: "paperPlane",
+    doodleAlt: "A drawing of a paper plane",
+    body: "New country, new language, new winter coat. I started over.",
+  },
+  {
+    id: "cook-then-supervisor",
+    align: "left",
+    when: "The restaurant years, Toronto",
+    title: "Cook, then supervisor",
+    doodle: "steamingPot",
+    doodleAlt: "A drawing of a steaming pot",
+    body: "I started on the line at Jack Astor’s and won Rookie of the Year. After a few more restaurants, I finished this chapter as a supervisor at Pizzeria Libretto. Kitchens taught me to stay calm, and to notice what people need before they ask.",
+    award: { icon: "star", label: "award number one: best newbie" },
+  },
+  {
+    id: "back-to-school",
+    align: "right",
+    when: "2024",
+    title: "Back to school, to code",
+    doodle: "laptop",
+    doodleAlt: "A drawing of a laptop",
+    body: "I’d been wanting to do this for a while, so I finally did it: web development at Lighthouse Labs. My final project was a recipe app that looks like a fridge, because of course it was.",
+  },
+  {
+    id: "first-clients",
+    align: "mid",
+    when: "2025",
+    title: "My first clients",
+    doodle: "carrotPaintbrushLotus",
+    doodleAlt: "A drawing of a carrot, a paintbrush and a lotus",
+    body: "A chef, an artist and a yoga teacher each trusted me with their business online. I still work with real people and real problems, that’s the part I like.",
+  },
+  {
+    id: "intern-who-stayed-two",
+    align: "left",
+    when: "December 2025 to now",
+    title: "The intern who stayed, part two",
+    doodle: "stepsFlag",
+    doodleAlt: "A drawing of someone climbing three steps with a flag on top",
+    body: [
+      { text: "I joined MyKitchenOps as an intern. Three months later I was a software engineer. " },
+      { text: "Today I’m a co-founder.", type: "highlight" },
+      { text: " We build software for restaurant kitchens, so my whole path ended up being the job description." },
+    ],
+  },
+  {
+    id: "rising-star",
+    align: "right",
+    when: "December 2026",
+    title: "Rising Star",
+    doodle: "starAward",
+    doodleAlt: "A drawing of a star shaped award",
+    body: "Rookie of the Year in a kitchen, Rising Star in tech. This one came from the SOMOS Latinx in Tech Community Awards. My community voted, and I’m still smiling about it.",
+    award: { icon: "star", label: "award number two: new field" },
+  },
+  {
+    id: "you-are-here",
+    align: "mid",
+    current: true,
+    title: "You are here",
+    doodle: "heart",
+    body: [
+      { text: "I don’t know what the next stop looks like yet. If you have an idea, " },
+      { text: "tell me about it", type: "link", href: "#hello" },
+      { text: "." },
+    ],
+  },
+];

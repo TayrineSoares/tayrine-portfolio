@@ -1,0 +1,101 @@
+/* ============================================
+   TAILWIND FOUNDATIONS — new design system
+
+   Explicit layer split (equivalent to `@import "tailwindcss";`) so we have
+   a named `base` layer to drop our own small set of base-element rules
+   into, below `utilities` — this file now replaces global.css entirely.
+============================================ */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme" layer(theme);
+@import "tailwindcss/preflight" layer(base);
+@import "tailwindcss/utilities" layer(utilities);
+
+@layer base {
+  /* Design is light-only; stops the browser from re-theming form
+     controls/scrollbars if the OS is set to dark mode. */
+  :root {
+    color-scheme: light;
+  }
+
+  /* Preflight resets links to `color: inherit; text-decoration: inherit`.
+     Every link in the design handoff (nav, body copy, footer) is ink,
+     underlined, and turns red-pen on hover — set that once here instead
+     of on every <a>. */
+  a {
+    color: var(--color-ink);
+    text-decoration: underline;
+  }
+  a:hover {
+    color: var(--color-red-pen);
+  }
+}
+
+@theme {
+  /* Colors from the design handoff */
+  --color-paper: #fdfdff;
+  --color-grid: #dfe7fa;
+  --color-text: #1b2a63;
+  --color-ink: #1c39b0;
+  --color-red-pen: #c21f33;
+  --color-highlighter: #ffe45c;
+  --color-ticket: #fff0a8;
+  --color-fridge: #a5d7ec;
+
+  /* Fonts, self-hosted below */
+  --font-handwriting: "Reenie Beanie", cursive;
+  --font-body: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-ticket: "Courier Prime", "Courier New", monospace;
+}
+
+@font-face {
+  font-family: "Reenie Beanie";
+  src: url("/fonts/reenie-beanie.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Schibsted Grotesk";
+  src: url("/fonts/schibsted-grotesk-variable.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Courier Prime";
+  src: url("/fonts/courier-prime-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Courier Prime";
+  src: url("/fonts/courier-prime-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Graph paper background used behind the new page sections */
+@utility bg-graph-paper {
+  background-color: var(--color-paper);
+  background-image:
+    linear-gradient(var(--color-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Highlighter-marker effect behind a run of text, used throughout the copy.
+   Below 820px it's allowed to wrap, so a long highlighted phrase doesn't
+   overflow a narrow column. */
+@utility highlight-mark {
+  white-space: nowrap;
+  background: linear-gradient(var(--color-highlighter), var(--color-highlighter)) no-repeat 0 78% / 100% 38%;
+
+  @media (max-width: 820px) {
+    white-space: normal;
+  }
+}

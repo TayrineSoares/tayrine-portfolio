@@ -1,71 +1,35 @@
-import '../styles/Footer.css';
-import { Mail, Github, Linkedin, FileText } from 'lucide-react';
+import { contact, footer } from "../data/site";
 
+const Footer = () => (
+  <footer id="hello" className="bg-ink text-white">
+    <div className="mx-auto max-w-[1160px] px-6 pt-[72px] pb-10">
+      <h2 className="font-handwriting text-[clamp(64px,8vw,112px)] leading-[0.85] font-normal">
+        {footer.heading}
+      </h2>
+      <p className="mt-5 max-w-[32em] text-xl">{footer.body}</p>
+      <p className="mt-[22px]">
+        <a
+          href={`mailto:${contact.email}`}
+          className="text-highlighter font-bold text-[clamp(20px,3vw,30px)] [overflow-wrap:anywhere]"
+        >
+          {contact.email}
+        </a>
+      </p>
 
-const Footer = () => {
-  const year = new Date().getFullYear();
-
-
-  return (
-   <div>
-    <div className="container footer-container" role="contentinfo">
-      {/* small note */}
-      <small className="muted">
-        © {year} Tayrine Soares
-      </small>
-
-      {/* quick links */}
-      <ul className="footer-links">
-        <li>
-          <a 
-            href="mailto:tayrinecristina@hotmail.com" 
-            aria-label="Email"
-            title="Email"
-            >
-            <Mail size={20} strokeWidth={1.75} />
-          </a>
-        </li>
-        <li>
-          <a
-            href="https://github.com/TayrineSoares"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="GitHub"
-            title="GitHub"
-          >
-            <Github size={20} strokeWidth={1.75} />
-          </a>
-        </li>
-        <li>
-          <a
-            href="https://www.linkedin.com/in/tayrine-soares"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="LinkedIn"
-            title="LinkedIn"
-          >
-            <Linkedin size={20} strokeWidth={1.75} />
-          </a>
-          
-        </li>
-        <li>
-          <a
-            href="/Tayrine_Soares_Resume.pdf"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="Resume"
-            title="Resume"
-          >
-            <FileText size={20} strokeWidth={1.75} />
-          </a>
-        </li>
-        <li><a href="#hero">Back to top ↑</a></li>
-      </ul>
-
+      <div className="mt-[46px] flex flex-wrap gap-x-[30px] gap-y-2.5">
+        <a href={contact.linkedin} target="_blank" rel="noopener noreferrer" className="py-2.5 text-white">
+          LinkedIn
+        </a>
+        <a href={contact.github} target="_blank" rel="noopener noreferrer" className="py-2.5 text-white">
+          GitHub
+        </a>
+        <a href={contact.resume} target="_blank" rel="noopener noreferrer" className="py-2.5 text-white">
+          My resume
+        </a>
+        <span className="ml-auto py-2.5">{footer.copyright}</span>
+      </div>
     </div>
-
-   </div>
-  )
-};
+  </footer>
+);
 
 export default Footer;
