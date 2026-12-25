@@ -9,6 +9,16 @@ import LoopDrawing from "../components/LoopDrawing";
 
 const h2Class = "text-ink m-0 font-handwriting text-[clamp(50px,5vw,70px)] leading-[0.9] font-normal";
 
+// "problem"/"myPart" are usually one paragraph, but some pages need two.
+const Paragraphs = ({ text }) => {
+  const paragraphs = Array.isArray(text) ? text : [text];
+  return paragraphs.map((paragraph, i) => (
+    <p key={paragraph} className={i === 0 ? "mt-[18px] text-xl" : "mt-3.5 text-xl"}>
+      {paragraph}
+    </p>
+  ));
+};
+
 const FeatureMedia = ({ feature }) => {
   if (feature.media.type === "phoneRow") {
     return (
@@ -88,11 +98,11 @@ const ProjectPage = () => {
       <section className="mx-auto grid max-w-[1160px] grid-cols-[repeat(auto-fit,minmax(min(420px,100%),1fr))] gap-x-16 gap-y-11 px-6 pt-10 pb-15">
         <div>
           <h2 className={h2Class}>The problem</h2>
-          <p className="mt-[18px] text-xl">{project.problem}</p>
+          <Paragraphs text={project.problem} />
         </div>
         <div>
           <h2 className={h2Class}>My part</h2>
-          <p className="mt-[18px] text-xl">{project.myPart}</p>
+          <Paragraphs text={project.myPart} />
         </div>
       </section>
 

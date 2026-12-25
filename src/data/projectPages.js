@@ -136,7 +136,7 @@ export const projectPages = [
     tagline:
       "Online ordering, weekly plans and a partner program for a chef who runs an organic meal delivery and catering business.",
     meta: [
-      { label: "my role", value: "Design and full-stack development, working directly with the client" },
+      { label: "my role", value: "Full-stack development, working directly with the client" },
       { label: "when", value: "2025 to now" },
       { label: "stack", value: "React, Express, Supabase, Stripe, Resend, Vercel" },
       {
@@ -166,9 +166,11 @@ export const projectPages = [
     },
     problem:
       "Every order took time away from cooking. The business needed a shop that customers could use on their own, and that the team could run without a developer.",
-    myPart:
-      "I built it end to end: requirements, interface, database, payments and launch. I’m still the person they talk to when they have a new idea, so the site keeps growing with the business.",
-    builtHeading: "What I built",
+    myPart: [
+      "I worked across the full stack: the database, the payments, the emails, the admin, the weekly plans and the partner program. Alejandra Vergara designed the original UI, and Dartanhan Ramos worked with me on the front end.",
+      "I’m still the person they talk to when they have a new idea, so the site keeps growing with the business.",
+    ],
+    builtHeading: "What we built",
     features: [
       {
         title: "A menu that answers questions first",
@@ -189,7 +191,7 @@ export const projectPages = [
       {
         title: "Weekly plans",
         body: [
-          "After launch, we added subscriptions: 10, 15 or 20 meals a week, and customers still pick every meal themselves.",
+          "After the launch came subscriptions: 10, 15 or 20 meals a week, and customers still pick every meal themselves.",
           "They can add extras to one week without changing the next, and see how much they save compared to ordering one by one.",
         ],
         imageFirst: true,
@@ -206,7 +208,7 @@ export const projectPages = [
         title: "Tools for the people behind it",
         body: [
           "The team manages the menu, orders, subscriptions and promo codes from their own admin board, without calling me. Each page explains what it’s for in plain words.",
-          "A partner program gives people a personal code. Partners can follow their earnings and choose money or store credit.",
+          "The partner program gives each partner a personal code. Partners can follow their earnings and choose money or store credit.",
         ],
         imageFirst: false,
         media: {
@@ -252,7 +254,7 @@ export const projectPages = [
     closing: [
       {
         title: "The result",
-        body: "Sales went up 30% in the first month after launch. Since then we’ve added weekly plans and the partner program.",
+        body: "Sales went up 30% in the first month after launch. Since then, it has grown with weekly plans and the partner program.",
       },
       {
         title: "What I learned",
@@ -402,7 +404,7 @@ export const projectPages = [
     problem:
       "Ana asked for a website that reflects calm and good vibes. It also had to bring her classes, reiki sessions, retreats and videos together, without making the page feel busy.",
     myPart:
-      "I designed and built it: the layout, the colors, the type and every screen size. I also set up how it looks on Google and when someone shares the link.",
+      "I designed and built it: the layout, the colors, the type and every screen size. I also did the technical SEO: page metadata, a canonical URL, and Open Graph and Twitter Card tags, so a shared link opens with its own title, text and image.",
     builtHeading: "What I built",
     features: [
       {
