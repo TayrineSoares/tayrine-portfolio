@@ -1,3 +1,4 @@
+import { useLayoutEffect } from "react";
 import { createBrowserRouter, RouterProvider, Outlet, ScrollRestoration, Navigate } from "react-router";
 import Home from "./pages/Home";
 import ProjectPage from "./pages/ProjectPage";
@@ -6,12 +7,26 @@ import ProjectPage from "./pages/ProjectPage";
 // ScrollRestoration opens new pages at the top, restores scroll position on
 // back/forward, and scrolls to a #hash target (e.g. /#projects) when one is
 // present — all from the data router APIs, no extra code needed.
-const Layout = () => (
-  <div className="bg-graph-paper text-text font-body min-h-screen overflow-x-clip">
-    <Outlet />
-    <ScrollRestoration />
-  </div>
-);
+//
+// This still runs once more, directly, on the very first load of a fresh
+// session: some mobile browsers restore a leftover scroll position (from a
+// previous visit, or their own history cache) before React has even
+// mounted, which ScrollRestoration can't undo since it only reacts to
+// *navigations*, not the initial document load. Skipped when the URL
+// already has a #hash to scroll to, so a direct link to a section still
+// works.
+const Layout = () => {
+  useLayoutEffect(() => {
+    if (!window.location.hash) window.scrollTo(0, 0);
+  }, []);
+
+  return (
+    <div className="bg-graph-paper text-text font-body min-h-screen overflow-x-clip">
+      <Outlet />
+      <ScrollRestoration />
+    </div>
+  );
+};
 
 const router = createBrowserRouter([
   {

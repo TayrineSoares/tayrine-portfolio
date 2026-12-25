@@ -23,34 +23,32 @@ const SHARED_ARROWS = [
 ];
 
 const LoopDrawing = ({ ariaLabel, boxes, closingArrowPath }) => (
-  <div className="mt-[34px] overflow-x-auto">
-    <div className="min-w-[620px] max-w-[1000px]">
-      <svg
-        viewBox="0 0 1000 300"
-        role="img"
-        aria-label={ariaLabel}
-        className="block w-full"
-        fontFamily="Schibsted Grotesk, system-ui, sans-serif"
-      >
-        {boxes.map((box, i) => (
-          <g key={box.title}>
-            <path d={BOX_PATHS[i]} fill={i === 0 ? "#ffe45c" : "#ffffff"} stroke="#1c39b0" strokeWidth="3" strokeLinejoin="round" />
-            <text x={BOX_TEXT_POS[i].x} y={BOX_TEXT_POS[i].titleY} textAnchor="middle" fontSize="19" fontWeight="700" fill="#1b2a63">
-              {box.title}
-            </text>
-            <text x={BOX_TEXT_POS[i].x} y={BOX_TEXT_POS[i].subtitleY} textAnchor="middle" fontSize="16" fill="#1b2a63">
-              {box.subtitle}
-            </text>
-          </g>
-        ))}
-        <g fill="none" stroke="#c21f33" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
-          {SHARED_ARROWS.map((d) => (
-            <path key={d} d={d} />
-          ))}
-          <path d={closingArrowPath} />
+  <div className="mt-[34px] max-w-[1000px]">
+    <svg
+      viewBox="0 0 1000 300"
+      role="img"
+      aria-label={ariaLabel}
+      className="block w-full"
+      fontFamily="Schibsted Grotesk, system-ui, sans-serif"
+    >
+      {boxes.map((box, i) => (
+        <g key={box.title}>
+          <path d={BOX_PATHS[i]} fill={i === 0 ? "#ffe45c" : "#ffffff"} stroke="#1c39b0" strokeWidth="3" strokeLinejoin="round" />
+          <text x={BOX_TEXT_POS[i].x} y={BOX_TEXT_POS[i].titleY} textAnchor="middle" fontSize="19" fontWeight="700" fill="#1b2a63">
+            {box.title}
+          </text>
+          <text x={BOX_TEXT_POS[i].x} y={BOX_TEXT_POS[i].subtitleY} textAnchor="middle" fontSize="16" fill="#1b2a63">
+            {box.subtitle}
+          </text>
         </g>
-      </svg>
-    </div>
+      ))}
+      <g fill="none" stroke="#c21f33" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+        {SHARED_ARROWS.map((d) => (
+          <path key={d} d={d} />
+        ))}
+        <path d={closingArrowPath} />
+      </g>
+    </svg>
   </div>
 );
 

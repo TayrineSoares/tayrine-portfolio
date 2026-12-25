@@ -6,6 +6,7 @@ import TapedShot from "../components/TapedShot";
 import PhoneFrame from "../components/PhoneFrame";
 import ProblemRow from "../components/ProblemRow";
 import LoopDrawing from "../components/LoopDrawing";
+import SectionDivider from "../components/SectionDivider";
 
 const h2Class = "text-ink m-0 font-handwriting text-[clamp(50px,5vw,70px)] leading-[0.9] font-normal";
 
@@ -59,11 +60,11 @@ const ProjectPage = () => {
     <div className="overflow-x-clip text-[18px] leading-[1.55]">
       <header className="mx-auto max-w-[1160px] px-6 pt-7">
         <Link to="/#projects" className="inline-block py-2.5">
-          Back to everything
+          Back
         </Link>
       </header>
 
-      <section className="mx-auto max-w-[1160px] px-6 pt-6 pb-15">
+      <section className="mx-auto max-w-[1160px] px-6 pt-6 pb-14">
         <h1 className="text-ink m-0 font-handwriting text-[clamp(68px,9vw,124px)] leading-[0.85] font-normal">
           {project.title}
         </h1>
@@ -95,7 +96,9 @@ const ProjectPage = () => {
         {project.demoNote && <p className="mt-[18px] text-base">{project.demoNote}</p>}
       </section>
 
-      <section className="mx-auto grid max-w-[1160px] grid-cols-[repeat(auto-fit,minmax(min(420px,100%),1fr))] gap-x-16 gap-y-11 px-6 pt-10 pb-15">
+      <SectionDivider />
+
+      <section className="mx-auto grid max-w-[1160px] grid-cols-[repeat(auto-fit,minmax(min(420px,100%),1fr))] gap-x-16 gap-y-11 px-6 pt-14 pb-14">
         <div>
           <h2 className={h2Class}>The problem</h2>
           <Paragraphs text={project.problem} />
@@ -106,7 +109,9 @@ const ProjectPage = () => {
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1160px] px-6 pt-[50px] pb-15">
+      <SectionDivider />
+
+      <section className="mx-auto max-w-[1160px] px-6 pt-14 pb-14">
         <h2 className={h2Class}>{project.builtHeading}</h2>
         <div className="mt-11 flex flex-col gap-21">
           {project.features.map((feature) => {
@@ -131,7 +136,9 @@ const ProjectPage = () => {
         </div>
       </section>
 
-      <section className="mx-auto max-w-[1160px] px-6 pt-[70px] pb-[70px]">
+      <SectionDivider />
+
+      <section className="mx-auto max-w-[1160px] px-6 pt-14 pb-14">
         <h2 className={h2Class}>{project.problemsHeading}</h2>
         <p className="mt-4 max-w-[38em] text-xl">{project.problemsIntro}</p>
 
@@ -146,7 +153,9 @@ const ProjectPage = () => {
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-[1160px] grid-cols-[repeat(auto-fit,minmax(min(420px,100%),1fr))] gap-x-16 gap-y-11 px-6 pt-[30px] pb-20">
+      <SectionDivider />
+
+      <section className="mx-auto grid max-w-[1160px] grid-cols-[repeat(auto-fit,minmax(min(420px,100%),1fr))] gap-x-16 gap-y-11 px-6 pt-14 pb-20">
         {project.closing.map((block) => (
           <div key={block.title}>
             <h2 className={h2Class}>{block.title}</h2>
