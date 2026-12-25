@@ -11,7 +11,7 @@ export const nav = [
 export const hero = {
   heading: ["Hi, I’m Tayrine.", "What can we make better?"],
   intro: [
-    { text: "I’m a full-stack software engineer and co-founder of MyKitchenOps. I listen, ask a lot of questions, and turn what I learn into products that " },
+    { text: "I’m a full-stack software engineer in Toronto. I listen, ask a lot of questions, and turn what I learn into products that " },
     { text: "work well and feel good to use.", type: "highlight" },
   ],
   body: "I like the whole process: understanding the problem, planning the solution, and building it end to end. Sometimes that means fixing what’s broken. Sometimes it’s making a good thing even better.",
@@ -24,7 +24,7 @@ export const ticket = {
   photo: { src: "/Tayrine_Soares_3.jpg", alt: "Tayrine smiling with her arms crossed" },
   lines: [
     { text: "1 Software engineer", weight: "bold" },
-    { text: "add co-founder", indent: true, emphasis: true },
+    { text: "add product mindset", indent: true, emphasis: true },
     { text: "add Rising Star award", indent: true, emphasis: true },
     { text: "1 Cook", weight: "bold" },
     { text: "upgrade to supervisor", indent: true },

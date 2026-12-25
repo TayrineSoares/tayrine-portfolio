@@ -54,7 +54,7 @@ export const timeline = [
   {
     id: "first-clients",
     align: "mid",
-    when: "2025",
+    when: "since 2025",
     title: "My first clients",
     doodle: "carrotPaintbrushLotus",
     doodleAlt: "A drawing of a carrot, a paintbrush and a lotus",
@@ -68,9 +68,8 @@ export const timeline = [
     doodle: "stepsFlag",
     doodleAlt: "A drawing of someone climbing three steps with a flag on top",
     body: [
-      { text: "I joined MyKitchenOps as an intern. Three months later I was a software engineer. " },
-      { text: "Today I’m a co-founder.", type: "highlight" },
-      { text: " We build software for restaurant kitchens, so my whole path ended up being the job description." },
+      { text: "I joined MyKitchenOps as an intern. Three months later I was a software engineer. Now I’m also a co-founder. We build software for restaurant kitchens, so my whole path ended up being " },
+      { text: "the job description.", type: "highlight" },
     ],
   },
   {

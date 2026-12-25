@@ -8,7 +8,7 @@ const Projects = () => (
     </h2>
     <p className="mt-3.5 text-xl">Pick one and I’ll tell you more about it.</p>
 
-    <div className="mt-11 grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-x-9 gap-y-12">
+    <div className="mt-11 flex flex-wrap justify-center gap-x-9 gap-y-12">
       {projects.map((project) => (
         <ProjectCard key={project.id} project={project} />
       ))}

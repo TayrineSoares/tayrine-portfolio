@@ -28,6 +28,12 @@
   a:hover {
     color: var(--color-red-pen);
   }
+
+  /* Visible keyboard focus, matching the design handoff. */
+  :focus-visible {
+    outline: 3px solid var(--color-red-pen);
+    outline-offset: 4px;
+  }
 }
 
 @theme {

@@ -1,7 +1,7 @@
 import { contact, footer } from "../data/site";
 
 const Footer = () => (
-  <footer id="hello" className="bg-ink text-white">
+  <footer id="hello" className="bg-text text-white">
     <div className="mx-auto max-w-[1160px] px-6 pt-[72px] pb-10">
       <h2 className="font-handwriting text-[clamp(64px,8vw,112px)] leading-[0.85] font-normal">
         {footer.heading}
