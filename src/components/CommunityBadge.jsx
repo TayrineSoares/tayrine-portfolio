@@ -3,8 +3,8 @@ import { CrossedFlags } from "./Doodles";
 
 const CommunityBadge = ({ badge }) => (
   <article
-    style={{ transform: `rotate(${badge.rotate}deg)` }}
-    className="flex flex-col items-center"
+    style={{ "--rotate": `${badge.rotate}deg` }}
+    className="hover-badge flex flex-col items-center"
   >
     <CrossedFlags color={badge.flagColor} className="-mb-2 block h-24 w-[120px]" />
     <div className="border-ink box-border w-full flex-1 border-[3px] bg-white px-[26px] pt-6 pb-7">

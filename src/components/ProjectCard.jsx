@@ -4,8 +4,8 @@ import TapedShot from "./TapedShot";
 const ProjectCard = ({ project }) => (
   <Link
     to={`/projects/${project.id}`}
-    style={{ transform: `rotate(${project.tilt}deg)` }}
-    className="relative block w-[calc(33.333%-24px)] bg-white px-3.5 pt-3.5 pb-5 text-left no-underline shadow-[0_2px_5px_rgba(27,42,99,0.28)] max-[980px]:w-[calc(50%-18px)] max-[660px]:w-full"
+    style={{ "--rotate": `${project.tilt}deg` }}
+    className="hover-card relative block w-[calc(33.333%-24px)] bg-white px-3.5 pt-3.5 pb-5 text-left no-underline shadow-[0_2px_5px_rgba(27,42,99,0.28)] max-[980px]:w-[calc(50%-18px)] max-[660px]:w-full"
   >
     <TapedShot
       src={project.img}

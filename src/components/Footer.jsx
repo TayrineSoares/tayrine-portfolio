@@ -10,7 +10,7 @@ const Footer = () => (
       <p className="mt-[22px]">
         <a
           href={`mailto:${contact.email}`}
-          className="text-highlighter font-bold text-[clamp(20px,3vw,30px)] [overflow-wrap:anywhere]"
+          className="text-highlighter font-bold text-[clamp(16px,2.2vw,22px)] [overflow-wrap:anywhere]"
         >
           {contact.email}
         </a>

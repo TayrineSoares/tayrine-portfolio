@@ -21,8 +21,8 @@ const FridgeDoor = () => (
         {photos.map((photo) => (
           <figure
             key={photo.src}
-            style={{ marginTop: `${photo.top}px`, transform: `rotate(${photo.rotate}deg)` }}
-            className="relative bg-white px-2 pt-2 pb-3.5 shadow-[0_3px_0_rgba(0,0,0,0.22)]"
+            style={{ marginTop: `${photo.top}px`, "--rotate": `${photo.rotate}deg` }}
+            className="hover-mag relative bg-white px-2 pt-2 pb-3.5 shadow-[0_3px_0_rgba(0,0,0,0.22)]"
           >
             <img
               src={photo.src}

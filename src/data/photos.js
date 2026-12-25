@@ -1,16 +1,8 @@
 // "On my fridge door" photo gallery.
-// Miami, doces, New York and BeaverTails use the larger originals from
-// public/images (instagram3/4/6/5). Cocktails has no larger source available.
+// doces, New York and BeaverTails use the larger originals from
+// public/images (instagram4/6/5). Cocktails has no larger source available.
 
 export const photos = [
-  {
-    src: "/images/instagram3.jpg",
-    alt: "Tayrine in front of a large mural of painted faces",
-    rotate: -2.4,
-    top: 0,
-    caption: "Miami",
-    magnet: "#d23a22",
-  },
   {
     src: "/images/instagram4.jpg",
     alt: "Big steel pots of food with wooden spoons",

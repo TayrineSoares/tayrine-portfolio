@@ -105,3 +105,53 @@
     white-space: normal;
   }
 }
+
+/* ============================================
+   MOTION
+
+   Every rule below only exists inside `(prefers-reduced-motion:
+   no-preference)` — not disabled via `!important` after the fact, it simply
+   isn't declared at all when the visitor has reduced motion on, so there's
+   nothing to override and everything just renders in its resting position.
+============================================ */
+
+/* Project cards, fridge photos and community badges all carry their random
+   resting rotation through a `--rotate` custom property (set inline, since
+   the value is per-item data) rather than a plain `transform` on the
+   element — that way the hover state below is a normal stylesheet rule
+   that can simply replace it, instead of fighting an inline style's
+   specificity with `!important`. */
+@utility hover-card {
+  transform: rotate(var(--rotate, 0deg));
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: transform 0.25s;
+    &:hover,
+    &:focus-visible {
+      transform: rotate(0deg) translateY(-6px);
+    }
+  }
+}
+
+@utility hover-mag {
+  transform: rotate(var(--rotate, 0deg));
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: transform 0.25s;
+    &:hover {
+      transform: rotate(0deg) scale(1.05);
+    }
+  }
+}
+
+@utility hover-badge {
+  transform: rotate(var(--rotate, 0deg));
+  transform-origin: 50% 0;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: transform 0.3s;
+    &:hover {
+      transform: rotate(2.5deg);
+    }
+  }
+}

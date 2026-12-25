@@ -55,7 +55,7 @@ export const timeline = [
     id: "first-clients",
     align: "mid",
     when: "since 2025",
-    title: "My first clients",
+    title: "My first projects",
     doodle: "carrotPaintbrushLotus",
     doodleAlt: "A drawing of a carrot, a paintbrush and a lotus",
     body: "A chef, an artist and a yoga teacher each trusted me with their business online. I still work with real people and real problems, that’s the part I like.",
