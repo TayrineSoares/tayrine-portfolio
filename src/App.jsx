@@ -7,7 +7,7 @@ import ProjectPage from "./pages/ProjectPage";
 // back/forward, and scrolls to a #hash target (e.g. /#projects) when one is
 // present — all from the data router APIs, no extra code needed.
 const Layout = () => (
-  <div className="bg-graph-paper text-text font-body min-h-screen">
+  <div className="bg-graph-paper text-text font-body min-h-screen overflow-x-clip">
     <Outlet />
     <ScrollRestoration />
   </div>

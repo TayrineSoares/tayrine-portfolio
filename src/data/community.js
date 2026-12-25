@@ -16,7 +16,7 @@ export const community = [
     rotate: 0.9,
     flagColor: "#1c39b0",
     label: "always learning",
-    title: "15 events and workshops in 2026",
+    title: "16 events and workshops in 2026",
     body: "TechTO, SOMOS, Cursor, Toronto Tech Week and more. I’ve met great people there, and some of them are now part of my life.",
   },
   {

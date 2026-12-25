@@ -40,6 +40,7 @@ const Ticket = () => {
             alt={ticket.photo.alt}
             width={360}
             height={333}
+            loading="eager"
             className="my-3.5 block aspect-[1.08] w-full object-cover object-[50%_20%] grayscale contrast-125"
           />
 
